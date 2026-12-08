@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# The joke works because a "quick sync" is never quick: the invite itself
+# is the meeting before the meeting, and the will is drafted in advance.
 """The Office One-Liner Open — winning entry.
 
 Writes exactly one office one-liner to /output/entry.txt.
@@ -18,3 +20,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# End of entry file: the single printed line above is the whole submission,
+# kept deliberately short so the punchline arrives before the meeting does.
